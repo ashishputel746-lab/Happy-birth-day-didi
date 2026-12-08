@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#120d20">
+  <title>A Birthday Surprise for Didi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <audio id="birthdayMusic" src="birthday-bgm.mp3" loop preload="auto"></audio>
+
+  <button class="music-control" id="musicControl" onclick="toggleMusic()">
+    <span id="musicIcon">♫</span>
+    <span id="musicLabel">Music off</span>
+  </button>
+
+  <main class="surprise-page" id="surprisePage">
+    <section class="content intro-screen">
+      <div class="eyebrow">A LITTLE MAGIC FOR YOU</div>
+      <h1>A surprise<br><em>awaits you...</em></h1>
+      <p>Something beautiful has been prepared just for you, Didi.</p>
+      <button class="gift-button" onclick="showHeart()">
+        <span>🎁</span>
+      </button>
+      <p class="tap-hint">TAP THE GIFT TO BEGIN</p>
+    </section>
+  </main>
+
+  <div id="effectsLayer"></div>
+  <script src="script.js"></script>
+</body>
+</html>
